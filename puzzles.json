@@ -1,0 +1,168 @@
+[
+  {
+    "id": "easy_1",
+    "difficulty": "easy",
+    "lights": 3,
+    "switches": 2,
+    "effects": [
+      [1, 0, 1],
+      [0, 1, 0]
+    ],
+    "initial": [0, 0, 0],
+    "goal": [1, 1, 1]
+  },
+  {
+    "id": "easy_2",
+    "difficulty": "easy",
+    "lights": 3,
+    "switches": 3,
+    "effects": [
+      [1, 0, 0],
+      [0, 1, 0],
+      [0, 0, 1]
+    ],
+    "initial": [0, 0, 0],
+    "goal": [1, 1, 1]
+  },
+  {
+    "id": "easy_3",
+    "difficulty": "easy",
+    "lights": 3,
+    "switches": 3,
+    "effects": [
+      [1, 1, 0],
+      [0, 1, 0],
+      [0, 0, 1]
+    ],
+    "initial": [0, 1, 0],
+    "goal": [1, 0, 1]
+  },
+  {
+    "id": "easy_4",
+    "difficulty": "easy",
+    "lights": 3,
+    "switches": 2,
+    "effects": [
+      [1, 0, 1],
+      [0, 1, 0]
+    ],
+    "initial": [0, 0, 1],
+    "goal": [1, 1, 0]
+  },
+  {
+    "id": "medium_1",
+    "difficulty": "medium",
+    "lights": 4,
+    "switches": 3,
+    "effects": [
+      [1, 0, 0, 1],
+      [0, 1, 1, 0],
+      [1, 1, 0, 0]
+    ],
+    "initial": [0, 1, 0, 1],
+    "goal": [1, 1, 1, 1]
+  },
+  {
+    "id": "medium_2",
+    "difficulty": "medium",
+    "lights": 4,
+    "switches": 3,
+    "effects": [
+      [1, 0, 0, 1],
+      [0, 1, 0, 0],
+      [0, 0, 1, 1]
+    ],
+    "initial": [0, 0, 0, 0],
+    "goal": [1, 1, 0, 1]
+  },
+  {
+    "id": "medium_3",
+    "difficulty": "medium",
+    "lights": 4,
+    "switches": 4,
+    "effects": [
+      [1, 0, 0, 0],
+      [0, 1, 0, 1],
+      [0, 0, 1, 1],
+      [1, 0, 1, 0]
+    ],
+    "initial": [1, 0, 0, 0],
+    "goal": [0, 1, 1, 1]
+  },
+  {
+    "id": "medium_4",
+    "difficulty": "medium",
+    "lights": 4,
+    "switches": 3,
+    "effects": [
+      [1, 1, 0, 0],
+      [0, 1, 1, 0],
+      [0, 0, 1, 1]
+    ],
+    "initial": [0, 1, 0, 1],
+    "goal": [1, 0, 1, 0]
+  },
+
+  {
+    "id": "hard_1",
+    "difficulty": "hard",
+    "lights": 5,
+    "switches": 5,
+    "effects": [
+      [1, 0, 0, 1, 0],
+      [0, 1, 0, 1, 1],
+      [0, 0, 1, 0, 1],
+      [1, 1, 0, 0, 0],
+      [0, 0, 1, 1, 0]
+    ],
+    "initial": [0, 0, 0, 0, 0],
+    "goal": [1, 1, 1, 0, 1]
+  },
+  {
+    "id": "hard_2",
+    "difficulty": "hard",
+    "lights": 5,
+    "switches": 6,
+    "effects": [
+      [1, 0, 0, 0, 1],
+      [0, 1, 0, 1, 0],
+      [0, 0, 1, 1, 0],
+      [1, 0, 1, 0, 0],
+      [0, 1, 0, 0, 1],
+      [0, 0, 0, 1, 1]
+    ],
+    "initial": [1, 0, 0, 0, 1],
+    "goal": [0, 1, 1, 0, 0]
+  },
+  {
+    "id": "hard_3",
+    "difficulty": "hard",
+    "lights": 5,
+    "switches": 5,
+    "effects": [
+      [1, 1, 0, 0, 0],
+      [0, 1, 1, 0, 0],
+      [0, 0, 1, 1, 0],
+      [0, 0, 0, 1, 1],
+      [1, 0, 0, 0, 1]
+    ],
+    "initial": [0, 0, 0, 0, 0],
+    "goal": [1, 0, 0, 0, 1]
+  },
+  {
+    "id": "hard_4",
+    "difficulty": "hard",
+    "lights": 5,
+    "switches": 6,
+    "effects": [
+      [1, 0, 1, 0, 1],
+      [0, 1, 0, 1, 0],
+      [0, 0, 1, 0, 1],
+      [1, 1, 0, 1, 0],
+      [0, 0, 0, 1, 1],
+      [1, 1, 1, 0, 0]
+    ],
+    "initial": [0, 0, 0, 0, 0],
+    "goal": [1, 1, 1, 1, 1]
+  }
+]
